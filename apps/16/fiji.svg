@@ -1,0 +1,7 @@
+<!-- Gruvbox Mono: recoloured derivative of Gruvbox Plus by Sylwia Ptasinska (GPL-3.0), modified 2026. See NOTICE.md / Licenses. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" version="1.1">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#665c54; }</style>
+  </defs>
+  <path class="ColorScheme-Text" d="m0.5 1v14h3v-11h12v-3zm4 4v6h3v-6zm4 0v7h-4v3h7v-10zm4 0v10h3v-10z" fill="currentColor"/>
+</svg>

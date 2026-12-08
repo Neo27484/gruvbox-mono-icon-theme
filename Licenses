@@ -1,0 +1,31 @@
+Third-party licenses and attribution
+====================================
+
+This icon theme is a modified version of "Gruvbox Plus" by Sylwia Ptasinska
+(https://github.com/SylEleuth/gruvbox-plus-icon-pack), which is itself based on
+and inspired by the projects listed below. All listed components are free
+software; the combined work is distributed under the GNU General Public
+License, version 3 (see LICENSE).
+
+* CC BY-SA/GPL3 © 2018-2019 [Suru Icons](https://github.com/snwh/suru-icon-theme) by [Sam Hewitt](https://github.com/snwh).
+* GPL3 © 2018-2019 [Suru++ Ubuntu](https://github.com/Bonandry/suru-plus) by [Andrea Bonanni](https://github.com/Bonandry) and Gustavo Costa.
+* GPL3 © 2018-2019 Suru++ 25 by Gustavo Costa.
+* GPL3 © [Tela](https://github.com/vinceliuice/Tela-icon-theme) by [Vince Liuice](https://github.com/vinceliuice)
+* GPL3 © [Papirus](https://github.com/PapirusDevelopmentTeam/) by [Alexey Varfolomeev](https://github.com/varlesh).
+* GPL3 © [Numix](https://github.com/numixproject/numix-icon-theme) by Numix Team.
+* GPL3/MIT © 2015-2019 [La Capitaine](https://github.com/keeferrourke/la-capitaine-icon-theme) by [Keefer Rourke](https://github.com/keeferrourke).
+* GPL3 © [One Dark](https://github.com/adhec/one-dark-icons) by [Adhe](https://github.com/adhec)
+* GPL3 © [Breeze](https://invent.kde.org/plasma/breeze) by the KDE contributors.
+* MIT (Code) / CC-BY 4.0 (Grafiken) © Emoji-Icons, abgeleitet von [Twemoji](https://github.com/twitter/twemoji) by the Twitter Team.
+* GPL3/MIT © Numberless icons from Gravit Designer.
+* MIT © [Gruvbox color scheme](https://github.com/morhetz/gruvbox) by [Pavel Pertsev](https://github.com/morhetz).
+
+Additional in-file credits are kept in the header of `index.theme`.
+
+Modifications
+-------------
+
+Gruvbox Mono is a derivative work: the colour accents of the app icons were
+replaced with neutral warm greys / cream glyphs. The modification was made in
+2026 by the Gruvbox Mono maintainers. The original project is not responsible
+for this variant.
