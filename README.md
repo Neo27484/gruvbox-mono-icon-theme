@@ -55,7 +55,7 @@ Ptasinska und steht daher – wie das Original – unter der
 - Herkunft und Lizenzen der zugrunde liegenden Icon-Sets: [`Licenses`](Licenses)
 - Hinweise zu Marken, Änderungen und Weitergabe: [`NOTICE.md`](NOTICE.md)
 
-Copyright (C) 2026 **[DEIN NAME]** – Änderungen für Gruvbox Mono.
+Copyright (C) 2026 **Neo27484** – Änderungen für Gruvbox Mono.
 
 Kurz zusammengefasst: Du darfst das Theme nutzen, verändern und weitergeben,
 auch kommerziell, solange du den Lizenztext beilegst, die Urheberangaben
