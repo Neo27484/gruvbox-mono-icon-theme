@@ -3,9 +3,6 @@
 Eine monochrome Variante von **Gruvbox Plus Dark**: warme Grau-Kacheln,
 Creme-Glyphen und keine bunten Akzente mehr.
 
-Abgeleitet aus den vier Referenz-Icons `chromium-dark`, `steam-dark`,
-`thunderbird-dark` und `lollypop-inverted` des Originalprojekts.
-
 ![Vorschau bekannter Apps](preview.png)
 
 ![Zufällige Stichprobe](preview-random.png)
